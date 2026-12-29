@@ -104,14 +104,7 @@ npm install
 
 Create a `.env` file in the project root using `.env.example` as a template:
 
-```env
-VITE_SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
-VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY
-```
 
-Replace the placeholders with the public project URL and publishable/anon key from your Supabase project settings.
-
-**Security:** Never commit your `.env` file or expose a Supabase `service_role` key or other private credentials in frontend code.
 
 ### 5. Start the development server
 
