@@ -1,0 +1,9 @@
+{
+  "name": "EcoPulse - AI Waste Management",
+  "description": "Smart municipal waste management with AI-powered waste identification and truck scheduling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
