@@ -36,7 +36,7 @@ EcoPulse is a smart, multilingual community waste management platform designed t
 ## 📂 Project Structure
 
 ```text
-ECOPULSE-Website/
+EcoPulse/
 ├── .github/
 │   └── workflows/          # GitHub Actions CI workflow
 ├── components/             # React UI components
@@ -85,13 +85,13 @@ EcoPulse uses Supabase for its backend services:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kamalesh06-tech/ECOPULSE-Website.git
+git clone https://github.com/kamalesh06-tech/EcoPulse.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd ECOPULSE-Website
+cd EcoPulse
 ```
 
 ### 3. Install dependencies
@@ -137,7 +137,7 @@ EcoPulse is deployed on **Vercel** and connected to its GitHub repository.
 
 - **Production URL:** https://ecopulse-weld-five.vercel.app/
 - **Deployment platform:** Vercel
-- **Source repository:** https://github.com/kamalesh06-tech/ECOPULSE-Website
+- **Source repository:** https://github.com/kamalesh06-tech/EcoPulse
 - **Build command:** `npm run build`
 - **Output directory:** `dist`
 - **Environment variables:** Configure `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in the Vercel project settings for the required deployment environments.
@@ -164,7 +164,7 @@ When changes are pushed to the connected GitHub branch, Vercel can automatically
 **Kamalesh N**
 
 - [GitHub Profile](https://github.com/kamalesh06-tech)
-- [Project Repository](https://github.com/kamalesh06-tech/ECOPULSE-Website)
+- [Project Repository](https://github.com/kamalesh06-tech/EcoPulse)
 - [Live Project](https://ecopulse-weld-five.vercel.app/)
 
 ---
